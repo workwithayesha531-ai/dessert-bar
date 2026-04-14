@@ -1,0 +1,36 @@
+body{
+    background-image: url(img/dessert.jpg);
+    background-color: beige;
+    background-blend-mode: darken;
+    height: 200vh;
+    width: 200vh;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: top;
+    background-attachment: scroll;
+}
+H1{
+    background-color: pink;
+    color: red;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    word-spacing: 3px;
+    letter-spacing: 3px;
+      font-family: "Playwrite IE", cursive;
+
+}
+p{
+    text-align: center;
+    color: wheat;
+    word-spacing: 5px;
+    letter-spacing: 5px;
+    background-attachment: scroll;
+    margin: 50px;
+    padding:  50px left right;
+        font-family: "Archivo Black", sans-serif;
+
+
+}
+.HELLO{
+    text-align: center;
+}
